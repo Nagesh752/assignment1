@@ -1,0 +1,91 @@
+*{
+margin: 0px;
+padding: 0px;
+}
+.nov-bar{
+    display: flex;
+    background-color: black;
+    border-radius: 5px;
+    height: 60px;
+    margin-top: 5px;
+
+    
+}
+.nav-items{
+    margin-left: 60%;
+    margin-top: .8%;
+
+}
+.main-heading{
+    color: #ffff;
+    margin-left: 50px;
+    font-size: 34px;
+    margin-top: 15px;
+}
+.btns{
+    color: #ffff;
+    margin-left: auto;
+    font-size: 30px;
+       
+}
+.home{
+    padding: 5px;
+    margin-left: 10px;
+    margin-top: 50px;
+}
+.about{
+    padding: 5px;
+    margin-left: 10px;
+    margin-top: 50px;
+}
+.videos{
+    padding: 5px;
+    margin-left: 10px;
+    margin-top: 50px;
+}
+.contact{
+    padding: 5px;
+    margin-left: 10px;
+    margin-top: 50px;
+}
+
+.collect{
+    text-align: center;
+    font-size: 50px;
+    margin-top: 50px;
+    padding: 30px;
+
+}
+.para{
+    text-align: center;
+    font-size: 34px;
+    margin-left: 600px;
+    padding: 0px;
+}
+.video-card{
+    margin-right: 75px;
+    padding: 20px;
+    
+}
+.video-card{
+    margin-top: 40px;
+}
+.video{
+    margin: 100px;
+    margin-left: 150px;
+    padding: 0px;
+    text-align: center;
+    margin-top: 0px;
+    border: solid ;
+    border-width: 2px ;
+    
+}
+.paras{
+    color: black;
+    font-size: 24px; 
+    margin-right: 100px;  
+}
+.nag{
+    display: flex;
+}
+
